@@ -1,4 +1,5 @@
 resource "github_repository" "this" {
+  # checkov:skip=CKV_GIT_1:Org repositories are public
   allow_auto_merge            = true
   allow_merge_commit          = false
   allow_rebase_merge          = false
